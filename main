@@ -1,0 +1,461 @@
+import sqlite3
+import requests
+import time
+import schedule
+import logging
+from datetime import datetime
+from typing import List, Dict, Optional
+from dataclasses import dataclass
+from bs4 import BeautifulSoup
+import json
+import os
+from urllib.parse import urljoin, quote
+
+# Configure logging
+logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
+logger = logging.getLogger(__name__)
+
+@dataclass
+class Job:
+    """Data class for job information"""
+    id: str
+    title: str
+    description: str
+    bids_entries: str
+    started: str
+    price_usd: str
+    url: str
+    scraped_at: datetime
+
+class DatabaseManager:
+    """Handles all database operations"""
+    
+    def __init__(self, db_path: str = "freelancer_jobs.db"):
+        self.db_path = db_path
+        self.init_database()
+    
+    def init_database(self):
+        """Initialize the database with jobs table"""
+        with sqlite3.connect(self.db_path) as conn:
+            conn.execute('''
+                CREATE TABLE IF NOT EXISTS jobs (
+                    id TEXT PRIMARY KEY,
+                    title TEXT NOT NULL,
+                    description TEXT,
+                    bids_entries TEXT,
+                    started TEXT,
+                    price_usd TEXT,
+                    url TEXT,
+                    scraped_at TIMESTAMP,
+                    notified BOOLEAN DEFAULT FALSE
+                )
+            ''')
+            conn.commit()
+    
+    def job_exists(self, job_id: str) -> bool:
+        """Check if job already exists in database"""
+        with sqlite3.connect(self.db_path) as conn:
+            cursor = conn.cursor()
+            cursor.execute("SELECT 1 FROM jobs WHERE id = ?", (job_id,))
+            return cursor.fetchone() is not None
+    
+    def save_job(self, job: Job) -> bool:
+        """Save a job to database if it doesn't exist"""
+        if self.job_exists(job.id):
+            return False
+        
+        with sqlite3.connect(self.db_path) as conn:
+            conn.execute('''
+                INSERT INTO jobs (id, title, description, bids_entries, started, price_usd, url, scraped_at)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+            ''', (job.id, job.title, job.description, job.bids_entries, 
+                  job.started, job.price_usd, job.url, job.scraped_at))
+            conn.commit()
+        return True
+    
+    def get_unnotified_jobs(self) -> List[Job]:
+        """Get all jobs that haven't been notified yet"""
+        with sqlite3.connect(self.db_path) as conn:
+            cursor = conn.cursor()
+            cursor.execute('''
+                SELECT id, title, description, bids_entries, started, price_usd, url, scraped_at
+                FROM jobs WHERE notified = FALSE
+                ORDER BY scraped_at DESC
+            ''')
+            
+            jobs = []
+            for row in cursor.fetchall():
+                jobs.append(Job(*row))
+            return jobs
+    
+    def mark_jobs_notified(self, job_ids: List[str]):
+        """Mark jobs as notified"""
+        with sqlite3.connect(self.db_path) as conn:
+            placeholders = ','.join(['?' for _ in job_ids])
+            conn.execute(f'UPDATE jobs SET notified = TRUE WHERE id IN ({placeholders})', job_ids)
+            conn.commit()
+    
+    def get_all_jobs(self, limit: int = 100) -> List[Job]:
+        """Get all jobs from database"""
+        with sqlite3.connect(self.db_path) as conn:
+            cursor = conn.cursor()
+            cursor.execute('''
+                SELECT id, title, description, bids_entries, started, price_usd, url, scraped_at
+                FROM jobs ORDER BY scraped_at DESC LIMIT ?
+            ''', (limit,))
+            
+            jobs = []
+            for row in cursor.fetchall():
+                jobs.append(Job(*row))
+            return jobs
+
+class FreelancerScraper:
+    """Handles scraping jobs from Freelancer.com"""
+    
+    def __init__(self):
+        self.session = requests.Session()
+        self.session.headers.update({
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36'
+        })
+        self.base_url = "https://www.freelancer.com"
+    
+    def search_excel_jobs(self) -> List[Job]:
+        """Search for Excel jobs on Freelancer.com"""
+        search_url = f"{self.base_url}/jobs/excel/"
+        
+        try:
+            response = self.session.get(search_url, timeout=10)
+            response.raise_for_status()
+            
+            soup = BeautifulSoup(response.content, 'html.parser')
+            jobs = self._parse_job_listings(soup)
+            
+            logger.info(f"Found {len(jobs)} Excel jobs")
+            return jobs
+            
+        except requests.RequestException as e:
+            logger.error(f"Error fetching jobs: {e}")
+            return []
+    
+    def _parse_job_listings(self, soup: BeautifulSoup) -> List[Job]:
+        """Parse job listings from the HTML soup"""
+        jobs = []
+        job_cards = soup.find_all('div', class_=['JobSearchCard-item', 'project-item'])
+        
+        for card in job_cards:
+            try:
+                job = self._parse_single_job(card)
+                if job:
+                    jobs.append(job)
+            except Exception as e:
+                logger.warning(f"Error parsing job card: {e}")
+                continue
+        
+        return jobs
+    
+    def _parse_single_job(self, card) -> Optional[Job]:
+        """Parse a single job card"""
+        # Extract job ID from data attributes or URL
+        job_id = self._extract_job_id(card)
+        if not job_id:
+            return None
+        
+        # Extract title
+        title_elem = card.find('a', class_=['JobSearchCard-primary-heading-link'])
+        if not title_elem:
+            title_elem = card.find('h3') or card.find('a')
+        title = title_elem.get_text(strip=True) if title_elem else "No title"
+        
+        # Extract description
+        desc_elem = card.find('p', class_=['JobSearchCard-primary-description'])
+        if not desc_elem:
+            desc_elem = card.find('div', class_='project-description') or card.find('p')
+        description = desc_elem.get_text(strip=True) if desc_elem else "No description"
+        description = description[:500] + "..." if len(description) > 500 else description
+        
+        # Extract bids/entries
+        bids_elem = card.find('span', class_=['JobSearchCard-secondary-entry'])
+        if not bids_elem:
+            bids_elem = card.find('span', string=lambda text: text and 'bid' in text.lower())
+        bids_entries = bids_elem.get_text(strip=True) if bids_elem else "0 bids"
+        
+        # Extract time started
+        time_elem = card.find('time') or card.find('span', class_='time')
+        started = time_elem.get_text(strip=True) if time_elem else "Recently"
+        
+        # Extract price
+        price_elem = card.find('div', class_=['JobSearchCard-secondary-price'])
+        if not price_elem:
+            price_elem = card.find('span', class_='price') or card.find('div', string=lambda text: text and '$' in text)
+        price_usd = price_elem.get_text(strip=True) if price_elem else "Price not specified"
+        
+        # Extract URL
+        url = ""
+        if title_elem and title_elem.get('href'):
+            url = urljoin(self.base_url, title_elem['href'])
+        
+        return Job(
+            id=job_id,
+            title=title,
+            description=description,
+            bids_entries=bids_entries,
+            started=started,
+            price_usd=price_usd,
+            url=url,
+            scraped_at=datetime.now()
+        )
+    
+    def _extract_job_id(self, card) -> Optional[str]:
+        """Extract job ID from various possible sources"""
+        # Try data attributes
+        for attr in ['data-project-id', 'data-id', 'id']:
+            if card.get(attr):
+                return str(card[attr])
+        
+        # Try from URL
+        link = card.find('a', href=True)
+        if link:
+            href = link['href']
+            # Extract ID from URL patterns like /projects/excel-123456/
+            import re
+            match = re.search(r'/projects/[^/]*-(\d+)/', href)
+            if match:
+                return match.group(1)
+            match = re.search(r'/(\d+)/?$', href)
+            if match:
+                return match.group(1)
+        
+        # Fallback: generate ID from title and time
+        title = card.find('a')
+        if title:
+            import hashlib
+            content = title.get_text(strip=True) + str(datetime.now().timestamp())
+            return hashlib.md5(content.encode()).hexdigest()[:10]
+        
+        return None
+
+class TelegramNotifier:
+    """Handles Telegram notifications"""
+    
+    def __init__(self, bot_token: str, chat_id: str):
+        self.bot_token = bot_token
+        self.chat_id = chat_id
+        self.api_url = f"https://api.telegram.org/bot{bot_token}"
+    
+    def send_message(self, text: str) -> bool:
+        """Send a message to Telegram"""
+        url = f"{self.api_url}/sendMessage"
+        data = {
+            'chat_id': self.chat_id,
+            'text': text,
+            'parse_mode': 'HTML',
+            'disable_web_page_preview': True
+        }
+        
+        try:
+            response = requests.post(url, data=data, timeout=10)
+            return response.status_code == 200
+        except requests.RequestException as e:
+            logger.error(f"Telegram notification failed: {e}")
+            return False
+
+class WhatsAppNotifier:
+    """Handles WhatsApp notifications using Twilio or similar service"""
+    
+    def __init__(self, account_sid: str, auth_token: str, from_number: str, to_number: str):
+        self.account_sid = account_sid
+        self.auth_token = auth_token
+        self.from_number = from_number
+        self.to_number = to_number
+    
+    def send_message(self, text: str) -> bool:
+        """Send a WhatsApp message using Twilio"""
+        try:
+            from twilio.rest import Client
+            client = Client(self.account_sid, self.auth_token)
+            
+            message = client.messages.create(
+                body=text,
+                from_=f"whatsapp:{self.from_number}",
+                to=f"whatsapp:{self.to_number}"
+            )
+            
+            return message.sid is not None
+        except Exception as e:
+            logger.error(f"WhatsApp notification failed: {e}")
+            return False
+
+class FreelancerJobBot:
+    """Main bot class that orchestrates everything"""
+    
+    def __init__(self, config: Dict):
+        self.db = DatabaseManager(config.get('db_path', 'freelancer_jobs.db'))
+        self.scraper = FreelancerScraper()
+        
+        # Initialize notifiers
+        self.telegram = None
+        self.whatsapp = None
+        
+        if config.get('telegram'):
+            self.telegram = TelegramNotifier(
+                config['telegram']['bot_token'],
+                config['telegram']['chat_id']
+            )
+        
+        if config.get('whatsapp'):
+            self.whatsapp = WhatsAppNotifier(
+                config['whatsapp']['account_sid'],
+                config['whatsapp']['auth_token'],
+                config['whatsapp']['from_number'],
+                config['whatsapp']['to_number']
+            )
+    
+    def run_job_search(self):
+        """Main job search and notification routine"""
+        logger.info("Starting job search...")
+        
+        # Scrape new jobs
+        jobs = self.scraper.search_excel_jobs()
+        
+        # Save new jobs to database
+        new_jobs = []
+        for job in jobs:
+            if self.db.save_job(job):
+                new_jobs.append(job)
+        
+        if new_jobs:
+            logger.info(f"Found {len(new_jobs)} new jobs")
+            self.notify_new_jobs(new_jobs)
+        else:
+            logger.info("No new jobs found")
+    
+    def notify_new_jobs(self, jobs: List[Job]):
+        """Send notifications for new jobs"""
+        if not jobs:
+            return
+        
+        # Create notification message
+        message = f"🔔 <b>{len(jobs)} New Excel Jobs Found!</b>\n\n"
+        
+        for i, job in enumerate(jobs[:5], 1):  # Limit to 5 jobs per notification
+            message += f"<b>{i}. {job.title}</b>\n"
+            message += f"💰 {job.price_usd}\n"
+            message += f"📊 {job.bids_entries}\n"
+            message += f"⏰ {job.started}\n"
+            if job.url:
+                message += f"🔗 <a href='{job.url}'>View Job</a>\n"
+            message += f"📝 {job.description[:100]}...\n\n"
+        
+        if len(jobs) > 5:
+            message += f"... and {len(jobs) - 5} more jobs available!"
+        
+        # Send notifications
+        success = True
+        if self.telegram:
+            success &= self.telegram.send_message(message)
+        
+        if self.whatsapp:
+            # For WhatsApp, send a simpler text message
+            whatsapp_msg = message.replace('<b>', '').replace('</b>', '').replace('<a href=\'', '').replace('\'>', ' - ').replace('</a>', '')
+            success &= self.whatsapp.send_message(whatsapp_msg)
+        
+        if success:
+            # Mark jobs as notified
+            job_ids = [job.id for job in jobs]
+            self.db.mark_jobs_notified(job_ids)
+    
+    def get_all_jobs(self) -> List[Job]:
+        """Get all jobs from database"""
+        return self.db.get_all_jobs()
+    
+    def start_scheduler(self):
+        """Start the job scheduler"""
+        logger.info("Starting job scheduler (every 5 minutes)...")
+        
+        # Run immediately
+        self.run_job_search()
+        
+        # Schedule every 5 minutes
+        schedule.every(5).minutes.do(self.run_job_search)
+        
+        while True:
+            try:
+                schedule.run_pending()
+                time.sleep(60)  # Check every minute
+            except KeyboardInterrupt:
+                logger.info("Bot stopped by user")
+                break
+            except Exception as e:
+                logger.error(f"Scheduler error: {e}")
+                time.sleep(60)
+
+def create_config_template():
+    """Create a configuration template"""
+    config = {
+        "db_path": "freelancer_jobs.db",
+        "telegram": {
+            "bot_token": "YOUR_TELEGRAM_BOT_TOKEN",
+            "chat_id": "YOUR_TELEGRAM_CHAT_ID"
+        },
+        "whatsapp": {
+            "account_sid": "YOUR_TWILIO_ACCOUNT_SID",
+            "auth_token": "YOUR_TWILIO_AUTH_TOKEN", 
+            "from_number": "+14155238886",  # Your Twilio WhatsApp number
+            "to_number": "+1234567890"     # Your WhatsApp number
+        }
+    }
+    
+    with open('config.json', 'w') as f:
+        json.dump(config, f, indent=2)
+    
+    print("Configuration template created as config.json")
+    print("Please update the configuration file with your actual credentials.")
+
+def main():
+    """Main function"""
+    # Check if config exists
+    if not os.path.exists('config.json'):
+        create_config_template()
+        return
+    
+    # Load configuration
+    with open('config.json', 'r') as f:
+        config = json.load(f)
+    
+    # Create bot instance
+    bot = FreelancerJobBot(config)
+    
+    # Start the bot
+    try:
+        bot.start_scheduler()
+    except Exception as e:
+        logger.error(f"Bot startup failed: {e}")
+
+if __name__ == "__main__":
+    main()
+
+# Example usage and testing functions
+def test_scraper():
+    """Test the scraper functionality"""
+    scraper = FreelancerScraper()
+    jobs = scraper.search_excel_jobs()
+    
+    print(f"Found {len(jobs)} jobs:")
+    for job in jobs[:3]:  # Show first 3 jobs
+        print(f"- {job.title}")
+        print(f"  Price: {job.price_usd}")
+        print(f"  Bids: {job.bids_entries}")
+        print(f"  URL: {job.url}")
+        print()
+
+def view_database_jobs():
+    """View jobs in the database"""
+    db = DatabaseManager()
+    jobs = db.get_all_jobs(limit=10)
+    
+    print(f"Database contains {len(jobs)} jobs:")
+    for job in jobs:
+        print(f"- {job.title}")
+        print(f"  Scraped: {job.scraped_at}")
+        print(f"  Price: {job.price_usd}")
+        print()

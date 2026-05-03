@@ -1,0 +1,628 @@
+Name,Process,# of foods,# of data
+"Anthocyanins, total",jam making,3,6
+"Anthocyanins, total","frozen, stored frozen",1,4
+"Anthocyanins, total",stored refrigerated,1,1
+"Anthocyanins, total",blanched,2,7
+"Anthocyanins, total",stored at room temperature,1,2
+"Anthocyanins, total",boiled,4,10
+"Anthocyanins, total",steamed,1,2
+"Anthocyanins, total",grilled,1,1
+"Anthocyanins, total",microwaved,1,1
+"Cyanidin 3,5-O-diglucoside",pasteurized,1,4
+"Cyanidin 3,5-O-diglucoside",stored refrigerated,1,4
+Cyanidin 3-O-(6''-malonyl-glucoside),frozen,1,1
+Cyanidin 3-O-(6''-malonyl-glucoside),freeze-dried,1,1
+Cyanidin 3-O-(6''-malonyl-laminaribioside),frozen,1,1
+Cyanidin 3-O-(6''-malonyl-laminaribioside),freeze-dried,1,1
+Cyanidin 3-O-(6''-p-coumaroyl-glucoside),"frozen, stored frozen",1,5
+Cyanidin 3-O-galactoside,stored at room temperature,1,6
+Cyanidin 3-O-galactoside,jam making,1,2
+Cyanidin 3-O-galactoside,stored refrigerated,1,6
+Cyanidin 3-O-glucoside,high-intensity pulsed electric fields,1,1
+Cyanidin 3-O-glucoside,frozen,4,7
+Cyanidin 3-O-glucoside,"frozen, stored frozen",1,5
+Cyanidin 3-O-glucoside,stored refrigerated,7,53
+Cyanidin 3-O-glucoside,freeze-dried,1,1
+Cyanidin 3-O-glucoside,puree making,1,3
+"Anthocyanins, total",jam making,3,6
+"Anthocyanins, total","frozen, stored frozen",1,4
+"Anthocyanins, total",stored refrigerated,1,1
+"Anthocyanins, total",blanched,2,7
+"Anthocyanins, total",stored at room temperature,1,2
+"Anthocyanins, total",boiled,4,10
+"Anthocyanins, total",steamed,1,2
+"Anthocyanins, total",grilled,1,1
+"Anthocyanins, total",microwaved,1,1
+"Cyanidin 3,5-O-diglucoside",pasteurized,1,4
+"Cyanidin 3,5-O-diglucoside",stored refrigerated,1,4
+Cyanidin 3-O-(6''-malonyl-glucoside),frozen,1,1
+Cyanidin 3-O-(6''-malonyl-glucoside),freeze-dried,1,1
+Cyanidin 3-O-(6''-malonyl-laminaribioside),frozen,1,1
+Cyanidin 3-O-(6''-malonyl-laminaribioside),freeze-dried,1,1
+Cyanidin 3-O-(6''-p-coumaroyl-glucoside),"frozen, stored frozen",1,5
+Cyanidin 3-O-galactoside,stored at room temperature,1,6
+Cyanidin 3-O-galactoside,jam making,1,2
+Cyanidin 3-O-galactoside,stored refrigerated,1,6
+Cyanidin 3-O-glucoside,high-intensity pulsed electric fields,1,1
+Cyanidin 3-O-glucoside,frozen,4,7
+Cyanidin 3-O-glucoside,"frozen, stored frozen",1,5
+Cyanidin 3-O-glucoside,stored refrigerated,7,53
+Cyanidin 3-O-glucoside,freeze-dried,1,1
+Cyanidin 3-O-glucoside,puree making,1,3
+Cyanidin 3-O-glucoside,stored at room temperature,4,71
+Cyanidin 3-O-glucoside,pasteurized,2,6
+Cyanidin 3-O-glucoside,jam making,1,9
+Cyanidin 3-O-glucoside,stored frozen,2,20
+Cyanidin 3-O-glucosyl-rutinoside,jam making,1,1
+Cyanidin 3-O-glucosyl-rutinoside,frozen,2,2
+Cyanidin 3-O-glucosyl-rutinoside,stored refrigerated,1,2
+Cyanidin 3-O-glucosyl-rutinoside,stored frozen,1,4
+Cyanidin 3-O-laminaribioside,frozen,1,1
+Cyanidin 3-O-laminaribioside,freeze-dried,1,1
+Cyanidin 3-O-rutinoside,dried,1,6
+Cyanidin 3-O-rutinoside,"frozen, stored frozen",1,5
+Cyanidin 3-O-rutinoside,jam making,1,1
+Cyanidin 3-O-rutinoside,frozen,2,2
+Cyanidin 3-O-rutinoside,stored refrigerated,2,17
+Cyanidin 3-O-rutinoside,stored at room temperature,1,8
+Cyanidin 3-O-rutinoside,stored frozen,1,4
+Cyanidin 3-O-sophoroside,frozen,2,5
+Cyanidin 3-O-sophoroside,stored refrigerated,1,2
+Cyanidin 3-O-sophoroside,stored frozen,1,16
+"Delphinidin 3,5-O-diglucoside",pasteurized,1,4
+"Delphinidin 3,5-O-diglucoside",stored refrigerated,1,4
+Delphinidin 3-O-arabinoside,jam making,1,2
+Delphinidin 3-O-arabinoside,stored refrigerated,1,6
+Delphinidin 3-O-arabinoside,stored at room temperature,1,6
+Delphinidin 3-O-galactoside,stored refrigerated,1,6
+Delphinidin 3-O-galactoside,stored at room temperature,1,6
+Delphinidin 3-O-galactoside,jam making,1,2
+Delphinidin 3-O-glucoside,stored at room temperature,1,14
+Delphinidin 3-O-glucoside,"frozen, stored frozen",1,5
+Delphinidin 3-O-glucoside,boiled,1,1
+Delphinidin 3-O-glucoside,pressure-boiled,1,1
+Delphinidin 3-O-glucoside,steamed,1,1
+Delphinidin 3-O-glucoside,pressure-steamed,1,1
+Delphinidin 3-O-glucoside,pasteurized,1,4
+Delphinidin 3-O-glucoside,stored refrigerated,1,4
+Delphinidin 3-O-rutinoside,"frozen, stored frozen",1,5
+Malvidin,boiled,1,1
+"Malvidin 3,5-O-diglucoside",boiled,1,1
+"Malvidin 3,5-O-diglucoside",pressure-boiled,1,1
+"Malvidin 3,5-O-diglucoside",steamed,1,1
+Malvidin 3-O-(6''-p-coumaroyl-glucoside),stored at room temperature,1,14
+Malvidin 3-O-arabinoside,jam making,1,2
+Malvidin 3-O-arabinoside,stored refrigerated,1,6
+Malvidin 3-O-arabinoside,stored at room temperature,1,6
+Malvidin 3-O-galactoside,jam making,1,2
+Malvidin 3-O-galactoside,stored refrigerated,1,6
+Malvidin 3-O-galactoside,stored at room temperature,1,6
+Malvidin 3-O-glucoside,boiled,1,1
+Malvidin 3-O-glucoside,pressure-boiled,1,1
+Malvidin 3-O-glucoside,steamed,1,1
+Malvidin 3-O-glucoside,pressure-steamed,1,1
+Malvidin 3-O-glucoside,stored at room temperature,1,14
+"Pelargonidin 3,5-O-diglucoside",pasteurized,1,4
+"Pelargonidin 3,5-O-diglucoside",stored refrigerated,1,4
+Pelargonidin 3-O-(6''-acetyl-glucoside),stored refrigerated,1,6
+Pelargonidin 3-O-(6''-acetyl-glucoside),stored at room temperature,1,6
+Pelargonidin 3-O-(6''-acetyl-glucoside),puree making,1,3
+Pelargonidin 3-O-(6''-malonyl-glucoside),puree making,1,3
+Pelargonidin 3-O-(6''-malonyl-glucoside),stored refrigerated,1,6
+Pelargonidin 3-O-(6''-malonyl-glucoside),stored at room temperature,1,6
+Pelargonidin 3-O-glucoside,puree making,1,3
+Pelargonidin 3-O-glucoside,stored refrigerated,5,36
+Pelargonidin 3-O-glucoside,stored at room temperature,2,49
+Pelargonidin 3-O-glucoside,pasteurized,2,6
+Pelargonidin 3-O-glucoside,jam making,1,9
+Pelargonidin 3-O-glucoside,high-intensity pulsed electric fields,1,1
+Pelargonidin 3-O-glucosyl-rutinoside,frozen,1,1
+Pelargonidin 3-O-glucosyl-rutinoside,stored refrigerated,1,2
+Pelargonidin 3-O-rutinoside,puree making,1,3
+Pelargonidin 3-O-rutinoside,stored refrigerated,5,43
+Pelargonidin 3-O-rutinoside,stored at room temperature,3,56
+Pelargonidin 3-O-rutinoside,jam making,1,9
+Pelargonidin 3-O-rutinoside,high-intensity pulsed electric fields,1,1
+Pelargonidin 3-O-rutinoside,pasteurized,1,2
+Pelargonidin 3-O-rutinoside,stored at room temperature,3,56
+Pelargonidin 3-O-sophoroside,frozen,1,1
+Pelargonidin 3-O-sophoroside,stored refrigerated,1,2
+Peonidin 3-O-galactoside,jam making,1,2
+Peonidin 3-O-galactoside,stored refrigerated,1,6
+Peonidin 3-O-galactoside,stored at room temperature,1,6
+Peonidin 3-O-glucoside,stored at room temperature,2,16
+Peonidin 3-O-glucoside,"frozen, stored frozen",1,5
+Peonidin 3-O-glucoside,stored refrigerated,1,3
+Peonidin 3-O-rutinoside,stored refrigerated,1,13
+Peonidin 3-O-rutinoside,stored at room temperature,1,7
+Peonidin 3-O-rutinoside,"frozen, stored frozen",1,5
+Petunidin 3-O-(6''-p-coumaroyl-glucoside),"frozen, stored frozen",1,5
+Petunidin 3-O-glucoside,pressure-steamed,1,1
+Petunidin 3-O-glucoside,jam making,1,2
+Petunidin 3-O-glucoside,stored refrigerated,1,6
+Petunidin 3-O-glucoside,stored at room temperature,2,20
+Petunidin 3-O-glucoside,"frozen, stored frozen",1,5
+Petunidin 3-O-glucoside,boiled,1,1
+Petunidin 3-O-glucoside,pressure-boiled,1,1
+Petunidin 3-O-glucoside,steamed,1,1
+Petunidin 3-O-rutinoside,"frozen, stored frozen",1,5
+Phloretin 2'-O-xylosyl-glucoside,stored at room temperature,1,7
+Phloridzin,stored at room temperature,1,7
+Phloridzin,stored refrigerated,1,6
+(+)-Catechin,pressure-boiled,1,1
+(+)-Catechin,steamed,1,1
+(+)-Catechin,pressure-steamed,1,1
+(+)-Catechin,puree making,2,5
+(+)-Catechin,stored refrigerated,3,27
+(+)-Catechin,stored at room temperature,2,14
+(+)-Catechin,pasteurized,1,5
+(+)-Catechin,boiled,1,1
+(+)-Catechin,dried,1,6
+(+)-Epicatechin,boiled,1,1
+(+)-Epicatechin,pressure-boiled,1,1
+(+)-Epicatechin,steamed,1,1
+(+)-Epicatechin,pressure-steamed,1,1
+(-)-Epicatechin,puree making,1,2
+(-)-Epicatechin,stored refrigerated,2,21
+(-)-Epicatechin,pasteurized,1,5
+(-)-Epicatechin,stored at room temperature,2,10
+(-)-Epicatechin,dried,1,6
+(-)-Epicatechin 3-O-gallate,steamed,1,1
+(-)-Epicatechin 3-O-gallate,pressure-steamed,1,1
+(-)-Epicatechin 3-O-gallate,stored refrigerated,1,3
+(-)-Epicatechin 3-O-gallate,boiled,1,1
+(-)-Epicatechin 3-O-gallate,pressure-boiled,1,1
+(-)-Epigallocatechin,stored refrigerated,1,3
+(-)-Epigallocatechin 3-O-gallate,stored refrigerated,1,3
+01 mers,jam making,1,2
+01 mers,stored refrigerated,1,3
+01 mers,stored at room temperature,1,3
+02 mers,stored at room temperature,1,3
+02 mers,jam making,1,2
+02 mers,stored refrigerated,1,3
+02-03 mers,stored refrigerated,1,3
+02-03 mers,stored at room temperature,1,3
+02-03 mers,jam making,1,2
+03 mers,jam making,1,2
+03 mers,stored refrigerated,1,3
+03 mers,stored at room temperature,1,3
+04 mers,jam making,1,2
+04 mers,stored refrigerated,1,3
+04 mers,stored at room temperature,1,3
+04-06 mers,stored refrigerated,1,3
+04-06 mers,stored at room temperature,1,3
+04-06 mers,jam making,1,2
+05 mers,jam making,1,2
+05 mers,stored refrigerated,1,3
+05 mers,stored at room temperature,1,3
+06 mers,stored at room temperature,1,3
+06 mers,jam making,1,2
+06 mers,stored refrigerated,1,3
+07 mers,jam making,1,2
+07 mers,stored refrigerated,1,3
+07 mers,stored at room temperature,1,3
+07-10 mers,jam making,1,2
+07-10 mers,stored refrigerated,1,3
+07-10 mers,stored at room temperature,1,3
+08 mers,jam making,1,2
+08 mers,stored refrigerated,1,3
+08 mers,stored at room temperature,1,3
+Procyanidin dimer B1,pasteurized,1,5
+Procyanidin dimer B1 3-O-gallate,pasteurized,1,4
+Procyanidin dimer B2,pasteurized,1,5
+Procyanidin dimer B3,pasteurized,1,4
+Procyanidin dimer B4,pasteurized,1,1
+Procyanidin trimer C1,pasteurized,1,5
+Procyanidin trimer T2,pasteurized,1,5
+Didymin,pasteurized,2,2
+Didymin,stored refrigerated,2,10
+Didymin,stored at room temperature,2,20
+Hesperetin,stored refrigerated,4,16
+Hesperetin,pasteurized,1,1
+Hesperetin,high-pressure processed,1,1
+Hesperetin,high-intensity pulsed electric fields,1,1
+Hesperidin,pasteurized,2,2
+Hesperidin,stored refrigerated,2,10
+Hesperidin,canned,1,1
+Hesperidin,canned,1,1
+Naringenin,boiled,2,2
+Naringenin,steamed,2,2
+Naringenin,stored refrigerated,4,16
+Naringenin,pasteurized,2,5
+Naringenin,high-pressure processed,1,1
+Naringenin,high-intensity pulsed electric fields,1,1
+Naringenin,stored at room temperature,2,36
+Naringenin,canned,1,6
+Naringenin 7-O-glucoside,stored at room temperature,2,36
+Naringenin 7-O-glucoside,canned,1,3
+Naringenin 7-O-glucoside,pasteurized,1,4
+"Naringenin, total",canned,1,3
+Narirutin,stored at room temperature,2,20
+Narirutin,pasteurized,2,2
+Narirutin,stored refrigerated,2,10
+Narirutin,canned,1,1
+Apigenin 7-O-glucoside,boiled,1,1
+Apigenin 7-O-glucoside,steamed,1,1
+Apigenin 7-O-glucoside,fried,1,1
+Apigenin 7-O-glucuronide,boiled,1,1
+Apigenin 7-O-glucuronide,steamed,1,1
+Apigenin 7-O-glucuronide,fried,1,1
+Luteolin,boiled,2,2
+Luteolin,steamed,2,2
+Nobiletin,pasteurized,2,2
+Nobiletin,stored refrigerated,2,10
+Nobiletin,stored at room temperature,1,2
+Sinensetin,pasteurized,2,2
+Sinensetin,stored refrigerated,2,10
+Sinensetin,stored at room temperature,1,2
+Tangeretin,pasteurized,2,2
+Tangeretin,stored refrigerated,2,10
+Tangeretin,stored at room temperature,1,2
+Tetramethylscutellarein,stored at room temperature,1,2
+Tetramethylscutellarein,pasteurized,2,2
+Tetramethylscutellarein,stored refrigerated,2,10
+"5,3',4'-Trihydroxy-3-methoxy-6:7-methylenedioxyflavone 4'-O-glucuronide",steamed,1,1
+"5,3',4'-Trihydroxy-3-methoxy-6:7-methylenedioxyflavone 4'-O-glucuronide",boiled,2,2
+"5,3',4'-Trihydroxy-3-methoxy-6:7-methylenedioxyflavone 4'-O-glucuronide",stored refrigerated,1,21
+"5,4'-Dihydroxy-3,3'-dimethoxy-6:7-methylenedioxyflavone 4'-O-glucuronide",boiled,2,2
+"5,4'-Dihydroxy-3,3'-dimethoxy-6:7-methylenedioxyflavone 4'-O-glucuronide",steamed,1,1
+Jaceidin 4'-O-glucuronide,boiled,2,2
+Jaceidin 4'-O-glucuronide,steamed,1,1
+Kaempferol,steamed,3,3
+Kaempferol,boiled,5,7
+Kaempferol,high-intensity pulsed electric fields,1,1
+Kaempferol,microwaved,2,3
+Kaempferol,pasteurized,2,3
+Kaempferol,fried,2,3
+Kaempferol,microwaved,2,3
+Kaempferol,high-intensity pulsed electric fields,1,1
+Kaempferol,fried,2,3
+Kaempferol,pasteurized,2,3
+Kaempferol,pressure-boiled,1,1
+Kaempferol,"frozen, stored frozen",2,4
+Kaempferol,jam making,11,11
+Kaempferol,stored frozen,2,4
+"Kaempferol 3,7-O-diglucoside",boiled,1,1
+Kaempferol 3-O-acetyl-glucoside,boiled,1,1
+Kaempferol 3-O-acetyl-glucoside,pressure-boiled,1,1
+Kaempferol 3-O-acetyl-glucoside,steamed,1,1
+Kaempferol 3-O-glucoside,"frozen, stored frozen",1,5
+Kaempferol 3-O-glucoside,boiled,2,2
+Kaempferol 3-O-glucoside,pressure-boiled,2,2
+Kaempferol 3-O-glucoside,steamed,1,1
+Kaempferol 3-O-glucoside,pressure-steamed,1,1
+Kaempferol 3-O-glucoside,jam making,1,1
+Kaempferol 3-O-glucoside,stored at room temperature,1,12
+Kaempferol 3-O-glucoside,dried,1,6
+Kaempferol 3-O-glucuronide,canned,1,1
+Kaempferol 3-O-rutinoside,puree making,1,2
+Kaempferol 3-O-rutinoside,pasteurized,1,4
+Kaempferol 3-O-rutinoside,stored at room temperature,2,36
+Kaempferol 3-O-rutinoside,"frozen, stored frozen",1,5
+Kaempferol 3-O-rutinoside,canned,1,3
+Kaempferol 3-O-sophoroside,boiled,1,1
+Kaempferol 3-O-xylosyl-rutinoside,canned,1,1
+Myricetin,stored at room temperature,1,12
+Myricetin,jam making,5,5
+Myricetin,boiled,1,1
+Myricetin,pressure-boiled,1,1
+Myricetin,steamed,1,1
+Myricetin,pressure-steamed,1,1
+Myricetin,high-intensity pulsed electric fields,1,1
+Myricetin,pasteurized,1,2
+Myricetin,stored refrigerated,3,11
+Myricetin 3-O-glucoside,stored at room temperature,1,12
+Myricetin 3-O-glucoside,"frozen, stored frozen",1,5
+Myricetin 3-O-rutinoside,"frozen, stored frozen",1,5
+Patuletin 3-O-(2''-feruloylglucosyl)(1->6)-[apiosyl(1->2)]-glucoside,boiled,2,2
+Patuletin 3-O-(2''-feruloylglucosyl)(1->6)-[apiosyl(1->2)]-glucoside,stored refrigerated,1,21
+Patuletin 3-O-(2''-feruloylglucosyl)(1->6)-[apiosyl(1->2)]-glucoside,steamed,1,1
+Patuletin 3-O-glucosyl-(1->6)-[apiosyl(1->2)]-glucoside,boiled,1,1
+Patuletin 3-O-glucosyl-(1->6)-[apiosyl(1->2)]-glucoside,stored refrigerated,1,21
+Quercetin,canned,2,9
+Quercetin,pasteurized,3,7
+Quercetin,pressure-boiled,1,1
+Quercetin,"frozen, stored frozen",3,6
+Quercetin,jam making,16,16
+Quercetin,freeze-dried,1,1
+Quercetin,boiled,8,16
+Quercetin,stored refrigerated,6,33
+Quercetin,fried,4,5
+Quercetin,baked,1,3
+Quercetin,microwaved,4,5
+Quercetin,steamed,3,3
+Quercetin,blanched,4,4
+Quercetin,high-intensity pulsed electric fields,1,1
+Quercetin,stored at room temperature,9,70
+Quercetin,pasteurized,3,7
+Quercetin,canned,2,9
+"Quercetin 3,4'-O-diglucoside",boiled,2,4
+"Quercetin 3,4'-O-diglucoside",baked,1,1
+"Quercetin 3,4'-O-diglucoside",stored at room temperature,2,14
+"Quercetin 3,4'-O-diglucoside",stored refrigerated,1,4
+"Quercetin 3,4'-O-diglucoside",frozen,1,1
+"Quercetin 3,4'-O-diglucoside",freeze-dried,1,1
+Quercetin 3-O-diglucoside,steamed,1,1
+Quercetin 3-O-diglucoside,microwaved,1,1
+Quercetin 3-O-diglucoside,fried,1,1
+Quercetin 3-O-diglucoside,boiled,1,1
+Quercetin 3-O-galactoside,stored at room temperature,2,8
+Quercetin 3-O-galactoside,jam making,1,1
+Quercetin 3-O-glucoside,"frozen, stored frozen",1,5
+Quercetin 3-O-glucoside,jam making,1,1
+Quercetin 3-O-glucoside,"frozen, stored frozen",1,5
+Quercetin 3-O-glucoside,boiled,1,1
+Quercetin 3-O-glucosyl-rhamnosyl-glucoside,boiled,1,1
+Quercetin 3-O-glucosyl-rhamnosyl-glucoside,steamed,1,1
+Quercetin 3-O-glucosyl-rhamnosyl-glucoside,microwaved,1,1
+Quercetin 3-O-glucosyl-rhamnosyl-glucoside,fried,1,1
+Quercetin 3-O-glucuronide,stored at room temperature,1,1
+Quercetin 3-O-glucuronide,canned,1,1
+Quercetin 3-O-glucuronide,dried,1,6
+Quercetin 3-O-rhamnoside,boiled,1,10
+Quercetin 3-O-rutinoside,dried,2,8
+Quercetin 3-O-rutinoside,"frozen, stored frozen",1,5
+Quercetin 3-O-rutinoside,puree making,1,2
+Quercetin 3-O-rutinoside,steamed,3,3
+Quercetin 3-O-rutinoside,microwaved,1,1
+Quercetin 3-O-rutinoside,fried,1,1
+Quercetin 3-O-rutinoside,boiled,8,29
+Quercetin 3-O-rutinoside,stored refrigerated,1,15
+Quercetin 3-O-rutinoside,canned,2,4
+Quercetin 3-O-rutinoside,stored at room temperature,4,45
+Quercetin 3-O-rutinoside,jam making,1,1
+Quercetin 3-O-rutinoside,pasteurized,1,4
+Quercetin 3-O-sophoroside,boiled,1,1
+Quercetin 3-O-xylosyl-rutinoside,canned,1,1
+Quercetin 4'-O-glucoside,stored refrigerated,1,4
+Quercetin 4'-O-glucoside,stored at room temperature,2,14
+Quercetin 4'-O-glucoside,frozen,1,1
+Quercetin 4'-O-glucoside,freeze-dried,1,1
+Quercetin 4'-O-glucoside,boiled,2,4
+Quercetin 4'-O-glucoside,baked,1,1
+"Spinacetin 3-O-(2""-feruloylglucosyl)(1->6)-[apiosyl(1->2)]-glucoside",boiled,1,1
+"Spinacetin 3-O-(2""-p-coumaroylglucosyl)(1->6)-[apiosyl(1->2)]-glucoside",boiled,1,1
+Spinacetin 3-O-glucosyl-(1->6)-glucoside,boiled,1,1
+Spinacetin 3-O-glucosyl-(1->6)-[apiosyl(1->2)]-glucoside,boiled,2,2
+Spinacetin 3-O-glucosyl-(1->6)-[apiosyl(1->2)]-glucoside,steamed,1,1
+Spinatoside 4'-O-glucuronide,stored refrigerated,1,21
+Spinatoside 4'-O-glucuronide,boiled,1,1
+Spinatoside 4'-O-glucuronide,steamed,1,1
+6''-O-Acetyldaidzin,fried,1,4
+6''-O-Acetyldaidzin,boiled,2,7
+6''-O-Acetylgenistin,fried,1,4
+6''-O-Acetylgenistin,boiled,3,9
+6''-O-Acetylglycitin,fried,1,1
+6''-O-Malonyldaidzin,boiled,2,8
+6''-O-Malonyldaidzin,fried,1,4
+6''-O-Malonylgenistin,fried,1,4
+6''-O-Malonylgenistin,boiled,3,9
+6''-O-Malonylglycitin,fried,1,4
+6''-O-Malonylglycitin,boiled,3,9
+Daidzein,fried,1,5
+Daidzein,boiled,3,9
+Daidzin,fried,1,4
+Daidzin,boiled,3,9
+Genistein,fried,1,5
+Genistein,boiled,3,9
+Genistin,boiled,3,9
+Genistin,fried,1,4
+Glycitein,fried,1,4
+Glycitein,boiled,2,8
+Glycitin,boiled,2,8
+Glycitin,fried,1,4
+Capsaicin,boiled,5,7
+Capsaicin,grilled,6,10
+Dihydrocapsaicin,boiled,5,7
+Dihydrocapsaicin,grilled,6,8
+Nordihydrocapsaicin,boiled,5,7
+Nordihydrocapsaicin,grilled,5,9
+Vanillin,baked,4,5
+"2,3,4-Trihydroxybenzoic acid",steamed,3,3
+"2,3,4-Trihydroxybenzoic acid",pressure-steamed,3,3
+"2,3,4-Trihydroxybenzoic acid",boiled,3,3
+"2,3,4-Trihydroxybenzoic acid",pressure-boiled,3,3
+2-Hydroxybenzoic acid,baked,2,3
+4-Hydroxybenzoic acid,steamed,3,3
+4-Hydroxybenzoic acid,roasted,1,1
+4-Hydroxybenzoic acid,boiled,4,4
+4-Hydroxybenzoic acid,canned,1,1
+4-Hydroxybenzoic acid,pressure-boiled,4,4
+4-Hydroxybenzoic acid,steamed,3,3
+4-Hydroxybenzoic acid,pressure-steamed,4,4
+4-Hydroxybenzoic acid,high-intensity pulsed electric fields,1,1
+4-Hydroxybenzoic acid,pasteurized,1,2
+4-Hydroxybenzoic acid,stored refrigerated,3,26
+Ellagic acid,jam making,8,9
+Ellagic acid,"frozen, stored frozen",2,6
+Ellagic acid,frozen,3,6
+Ellagic acid,stored refrigerated,6,37
+Ellagic acid,puree making,1,3
+Ellagic acid,stored at room temperature,1,6
+Ellagic acid,stored frozen,3,23
+Ellagic acid,high-intensity pulsed electric fields,1,1
+Ellagic acid,pasteurized,1,2
+Ellagic acid acetyl-arabinoside,jam making,1,1
+Ellagic acid acetyl-xyloside,jam making,1,1
+Ellagic acid arabinoside,jam making,1,1
+Gallic acid,stored at room temperature,1,2
+Gallic acid,boiled,5,15
+Gallic acid,pressure-boiled,4,4
+Gallic acid,steamed,4,4
+Gallic acid,pressure-steamed,4,4
+Gallic acid,roasted,1,11
+Gallic acid,canned,1,3
+Lambertianin C,frozen,1,1
+Lambertianin C,stored refrigerated,1,2
+Protocatechuic acid,pasteurized,1,4
+Protocatechuic acid,canned,1,3
+Protocatechuic acid,boiled,4,4
+Protocatechuic acid,pressure-boiled,4,4
+Protocatechuic acid,steamed,4,4
+Protocatechuic acid,microwaved,1,8
+Protocatechuic acid,pressure-steamed,3,3
+Sanguiin H-6,frozen,1,1
+Sanguiin H-6,stored refrigerated,1,2
+Syringic acid,boiled,3,4
+Syringic acid,steamed,2,2
+Syringic acid,pressure-steamed,2,2
+Syringic acid,pressure-boiled,1,1
+Syringic acid,baked,2,3
+Vanillic acid,pressure-boiled,4,4
+Vanillic acid,boiled,4,6
+Vanillic acid,steamed,2,2
+Vanillic acid,pressure-steamed,3,3
+Vanillic acid,baked,1,2
+Vanillic acid,roasted,1,1
+Vanillic acid,canned,1,1
+"1,3-Dicaffeoylquinic acid",pressure-boiled,1,2
+"1,5-Dicaffeoylquinic acid",fried,1,1
+"1,5-Dicaffeoylquinic acid",steamed,1,1
+"1,5-Dicaffeoylquinic acid",boiled,1,1
+2-S-Glutathionyl caftaric acid,stored at room temperature,1,2
+"3,5-Dicaffeoylquinic acid",fried,1,1
+"3,5-Dicaffeoylquinic acid",steamed,1,1
+"3,5-Dicaffeoylquinic acid",boiled,1,1
+"3,5-Dicaffeoylquinic acid",jam making,1,1
+3-Caffeoylquinic acid,boiled,1,5
+3-Caffeoylquinic acid,microwaved,1,4
+3-Caffeoylquinic acid,baked,1,5
+3-Caffeoylquinic acid,jam making,1,1
+3-Caffeoylquinic acid,dried,1,2
+3-Caffeoylquinic acid,stored refrigerated,1,15
+3-Caffeoylquinic acid,stored at room temperature,1,8
+3-p-Coumaroylquinic acid,dried,1,2
+"4,5-Dicaffeoylquinic acid",fried,1,1
+"4,5-Dicaffeoylquinic acid",steamed,1,1
+"4,5-Dicaffeoylquinic acid",boiled,1,1
+4-Caffeoylquinic acid,steamed,1,1
+4-Caffeoylquinic acid,fried,1,1
+4-Caffeoylquinic acid,microwaved,1,7
+4-Caffeoylquinic acid,baked,1,8
+4-Caffeoylquinic acid,baked,1,8
+4-Caffeoylquinic acid,jam making,1,1
+5-8'-Benzofuran dehydrodiferulic acid,baked,2,2
+5-8'-Dehydrodiferulic acid,baked,2,2
+5-Caffeoylquinic acid,pressure-steamed,2,2
+5-Caffeoylquinic acid,boiled,11,36
+5-Caffeoylquinic acid,steamed,8,8
+5-Caffeoylquinic acid,jam making,1,1
+5-Caffeoylquinic acid,fried,4,4
+5-Caffeoylquinic acid,dried,2,8
+5-Caffeoylquinic acid,grilled,1,1
+5-Caffeoylquinic acid,puree making,1,2
+5-Caffeoylquinic acid,stored at room temperature,4,51
+5-Caffeoylquinic acid,stored refrigerated,2,21
+5-Caffeoylquinic acid,microwaved,1,8
+5-Caffeoylquinic acid,pasteurized,1,4
+5-Caffeoylquinic acid,baked,1,8
+5-Caffeoylquinic acid,canned,1,3
+5-Caffeoylquinic acid,pressure-boiled,3,4
+5-Caffeoylquinic acid,ultra-high pressure homogenized,1,1
+Caffeic acid,grilled,1,1
+Caffeic acid,puree making,1,2
+Caffeic acid,fried,3,3
+Caffeic acid,stored at room temperature,7,83
+Caffeic acid,pasteurized,1,4
+Caffeic acid,blanched,1,1
+Caffeic acid,pressure-boiled,4,5
+Caffeic acid,stored frozen,2,4
+Caffeic acid,steamed,7,7
+Caffeic acid,boiled,12,27
+Caffeic acid,pressure-steamed,2,2
+Caffeic acid,grilled,1,1
+Caffeic acid,puree making,1,2
+Caffeic acid,stored at room temperature,7,83
+Caffeic acid,fried,3,3
+Cinnamic acid,steamed,2,2
+Cinnamic acid,pressure-boiled,1,1
+Cinnamic acid,boiled,2,2
+Ferulic acid,"soaked, boiled",1,1
+Ferulic acid,roasted,1,1
+Ferulic acid,nixtamalized,4,5
+Ferulic acid,canned,2,4
+Ferulic acid,baked,8,10
+Ferulic acid,blanched,1,1
+Ferulic acid,fried,5,6
+Ferulic acid,stored frozen,2,4
+Ferulic acid,steamed,3,3
+Ferulic acid,boiled,8,13
+Ferulic acid,pressure-boiled,1,1
+Ferulic acid,stored refrigerated,1,2
+Ferulic acid,fried,5,6
+Ferulic acid,stored frozen,2,4
+Ferulic acid,boiled,8,13
+Ferulic acid,steamed,3,3
+Feruloyl tartaric acid,stored at room temperature,1,2
+o-Coumaric acid,boiled,2,2
+o-Coumaric acid,pressure-boiled,1,1
+o-Coumaric acid,pressure-steamed,1,1
+o-Coumaric acid,stored refrigerated,1,2
+o-Coumaric acid,"blanched, frozen, stored frozen",1,1
+o-Coumaric acid,steamed,2,2
+p-Coumaric acid,roasted,2,13
+p-Coumaric acid,fried,2,2
+p-Coumaric acid,stored at room temperature,4,45
+p-Coumaric acid,"blanched, frozen, stored frozen",1,1
+p-Coumaric acid,frozen,2,2
+p-Coumaric acid,high-intensity pulsed electric fields,1,1
+p-Coumaric acid,stored refrigerated,6,31
+p-Coumaric acid,pasteurized,1,2
+p-Coumaric acid,puree making,1,2
+p-Coumaric acid,baked,2,3
+p-Coumaric acid,boiled,7,9
+p-Coumaric acid,canned,1,1
+p-Coumaric acid,"soaked, boiled",1,1
+p-Coumaric acid,blanched,1,1
+p-Coumaric acid,steamed,4,4
+p-Coumaric acid,stored frozen,2,4
+p-Coumaric acid,pressure-boiled,1,1
+p-Coumaroyl glucose,stored at room temperature,1,7
+p-Coumaroyl tartaric acid,stored at room temperature,1,2
+p-Coumaroylquinic acid,stored at room temperature,2,15
+p-Coumaroylquinic acid,stored refrigerated,1,15
+Sinapic acid,stored at room temperature,3,38
+Sinapic acid,canned,1,1
+Sinapic acid,blanched,1,1
+Sinapic acid,boiled,10,12
+Sinapic acid,stored frozen,2,4
+Sinapic acid,pressure-boiled,4,4
+Sinapic acid,steamed,7,7
+Sinapic acid,pressure-steamed,4,4
+Sinapic acid,"soaked, boiled",1,1
+Sinapic acid,fried,1,1
+Trans-Caffeoyl tartaric acid,stored at room temperature,2,30
+Trans-p-Coumaroyl tartaric acid,stored at room temperature,2,28
+"Polyphenols, total","frozen, stored frozen",12,62
+"Polyphenols, total","puree making, pasteurized",2,2
+"Polyphenols, total",canned,1,3
+"Polyphenols, total",soaked,3,26
+"Polyphenols, total",stored refrigerated,22,131
+"Polyphenols, total",freeze-dried,2,2
+"Polyphenols, total",stored frozen,2,20
+"Polyphenols, total",steamed,14,24
+"Polyphenols, total",jam making,14,18
+"Polyphenols, total","dehulled, soaked, boiled",1,4
+"Polyphenols, total",high-intensity pulsed electric fields,2,2
+"Polyphenols, total",baked,8,17
+"Polyphenols, total",stored at room temperature,17,129
+"Polyphenols, total","dehulled, soaked, pressure-boiled",1,4
+"Polyphenols, total",extruded,1,32
+"Polyphenols, total",fried,8,12
+"Polyphenols, total","frozen, stored frozen",12,62
+"Polyphenols, total","puree making, pasteurized",2,2
+"Polyphenols, total",canned,1,3
+"Polyphenols, total",soaked,3,26
+"Polyphenols, total",stored refrigerated,22,131
+"Polyphenols, total",freeze-dried,2,2
+"Polyphenols, total",boiled,37,108
+"Polyphenols, total",nixtamalized,4,4
+"Polyphenols, total",pressure-boiled,7,28
+"Polyphenols, total",frozen,6,11
+"Polyphenols, total",puree making,1,3
+"Polyphenols, total",grilled,7,14
+"Polyphenols, total","soaked, boiled",2,8
+"Polyphenols, total","soaked, dried",1,6
+"Polyphenols, total",pasteurized,3,7
+"Polyphenols, total",high-intensity pulsed electric fields,2,2
+"Polyphenols, total",baked,8,17
